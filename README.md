@@ -1,9 +1,6 @@
-<!-- Banner (follows the visitor's light or dark theme) -->
+<!-- Banner -->
 <a href="https://www.lochana.co">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" width="100%" alt="Adithya Lochana, Software Engineer. Software Engineering, Full-Stack Development, DevOps. lochana.co">
-  </picture>
+  <img src="assets/banner-light.webp" width="100%" alt="Adithya Lochana, Software Engineer. Software Engineering, Full-Stack Development, DevOps. lochana.co">
 </a>
 
 <br>
@@ -13,8 +10,8 @@ Software engineer working across full-stack development, application architectur
 🌐 [Portfolio](https://www.lochana.co) · 💼 [LinkedIn](https://www.linkedin.com/in/adithya-lochana)
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.webp"><img src="assets/work-light.webp" width="49%" alt="At Enkiveda: Associate Software Engineer building applications with C#/.NET and React, on Azure, Azure DevOps and Bicep"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/indie-dark.webp"><img src="assets/indie-light.webp" width="49%" alt="Independent work: web apps, SaaS products and developer tools, from frontend to APIs"></picture>
+  <img src="assets/work-light.webp" width="49%" alt="At Enkiveda: Associate Software Engineer building applications with C#/.NET and React, on Azure, Azure DevOps and Bicep">
+  <img src="assets/indie-light.webp" width="49%" alt="Independent work: web apps, SaaS products and developer tools, from frontend to APIs">
 </p>
 
 ## Featured
@@ -27,10 +24,7 @@ Software engineer working across full-stack development, application architectur
 
 ## Tech stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/icons-dark.svg">
-  <img src="assets/icons-light.svg" height="44" alt="React, TypeScript, Node.js, NestJS, Next.js, Docker, C#, .NET, Azure">
-</picture>
+<img src="assets/icons-light.svg" height="44" alt="React, TypeScript, Node.js, NestJS, Next.js, Docker, C#, .NET, Azure">
 
 <sub>Also: Azure DevOps · Bicep (Infrastructure as Code)</sub>
 
