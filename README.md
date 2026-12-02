@@ -1,7 +1,7 @@
 <!-- Banner -->
-<a href="https://www.lochana.co">
-  <img src="assets/banner-light.webp" width="100%" alt="Adithya Lochana, Software Engineer. Software Engineering, Full-Stack Development, DevOps. lochana.co">
-</a>
+<p>
+  <a href="https://www.lochana.co"><img src="assets/banner-light.webp" width="100%" alt="Adithya Lochana, Software Engineer. Software Engineering, Full-Stack Development, DevOps. lochana.co"></a>
+</p>
 
 <br>
 
