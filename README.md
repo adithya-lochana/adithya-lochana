@@ -3,8 +3,6 @@
   <a href="https://www.lochana.co"><img src="assets/banner-light.webp" width="100%" alt="Adithya Lochana, Software Engineer. Software Engineering, Full-Stack Development, DevOps. lochana.co"></a>
 </p>
 
-<br>
-
 Software engineer working across full-stack development, application architecture and cloud/DevOps. I enjoy designing and building applications, and understanding the systems behind them.
 
 🌐 [Portfolio](https://www.lochana.co) · 💼 [LinkedIn](https://www.linkedin.com/in/adithya-lochana)
