@@ -25,12 +25,16 @@ Articles and practical guides on software engineering, cloud and DevOps.
 ### Tools
 
 <p>
-  <img src="assets/profile/tools-software.svg" width="408" alt="Software: React, Next.js, Angular, Node.js, NestJS and C#">
-  <img src="assets/profile/tools-cloud.svg" width="408" alt="The cloud under it: Azure, AWS, Docker, GitHub Actions, Bicep and Firebase">
+  <picture><img src="assets/profile/tools-software.svg" width="408" alt="Software: React, Next.js, Angular, Node.js, NestJS and C#"></picture>
+  <picture><img src="assets/profile/tools-cloud.svg" width="408" alt="The cloud under it: Azure, AWS, Docker, GitHub Actions, Bicep and Firebase"></picture>
 </p>
 
 ### Get in touch
 
-<p><a href="mailto:hello@lochana.co"><img src="assets/profile/contact.svg" width="821" alt="Have something to build, or something to fix? Email hello@lochana.co"></a></p>
+<p><picture><img src="assets/profile/contact.svg" width="821" alt="Have something to build, or something to fix? Email me: hello@lochana.co"></picture></p>
 
-[hello@lochana.co](mailto:hello@lochana.co) · [LinkedIn](https://www.linkedin.com/in/adithya-lochana) · [lochana.co](https://www.lochana.co)
+```
+hello@lochana.co
+```
+
+[LinkedIn](https://www.linkedin.com/in/adithya-lochana) · [lochana.co](https://www.lochana.co)
